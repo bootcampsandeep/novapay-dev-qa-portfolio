@@ -43,7 +43,7 @@ number of cents, never a float.
 | The agents and CLAUDE.md with the money rule | ![agents](02-agents-and-claude-md.png) |
 | The defect: receipt $10.59, dashboard $10.58 | ![bug](03-receipt-vs-dashboard.png) |
 | The regression test, red then green | ![test](04-test-fails-1058.png), ![test](05-tests-pass-after-fix.png) |
-| The live dashboard at $10.59 after the deploy | ![live](08-live-dashboard-10-59) |
+| The live dashboard at $10.59 after the deploy | ![live](08-live-dashboard-10-59.png) |
 | The merged pull request and the history | ![pr](06-pr-approved.png), ![pr](07-pr-merged.png) |
 
 ## How it works
