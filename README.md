@@ -66,11 +66,11 @@ number of cents, never a float.
 - There are roles and users that work on various aspects of Novapay app development and maintenance, and I play the role of Tech lead who can direct the agents using Claude.
 - As Tech lead I must know when to use which agent like reproducing a bug using qa-engineer or fix a bug and test the API code locally in cloud server.
 - The agents are instructed in various prompt formats like below
-  - **Use** the <role> **agent**.
-  - **Goal:** <what you want, in one sentence>.
-  - **Context:** <what to read, and where it is>.
-  - **Limits:** <what it must not do>.
-  - **Done when:** <the checks you will make on the result>.
+  - **Use** the \<role> **agent**.
+  - **Goal:** \<what you want, in one sentence>.
+  - **Context:** \<what to read, and where it is>.
+  - **Limits:** \<what it must not do>.
+  - **Done when:** \<the checks you will make on the result>.
   - **Plan first and wait for my OK.**
 
 - [one thing about reviewing an agent's plan and its code]
