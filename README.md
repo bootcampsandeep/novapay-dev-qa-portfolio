@@ -66,12 +66,16 @@ number of cents, never a float.
 - There are roles and users that work on various aspects of Novapay app development and maintenance, and I play the role of Tech lead who can direct the agents using Claude.
 - As Tech lead I must know when to use which agent like reproducing a bug using qa-engineer or fix a bug and test the API code locally in cloud server.
 - The agents are instructed in various prompt formats like below
-  1. Use the backend-developer agent in the foreground. <Instruct the backend-developer agent with clear instructions to plan steps like change code, test it locally in preview and if it works then commit changes, send PR link to me and deploy to live once I approve> Then wait for my OK.
-  2. Use the qa-engineer agent in the foreground, <Instruct the qa-engineer with its skills to plan and run steps like reproduce a bug, prove that it is failing a scenario, not to fix the bug themselves, wait for backend-engineer to fix and deploy to live for then to retest> Then wait for my OK.
+Use the <role> agent.
+Goal: <what you want, in one sentence>.
+Context: <what to read, and where it is>.
+Limits: <what it must not do>.
+Done when: <the checks you will make on the result>.
+Plan first and wait for my OK.
 
 - [one thing about reviewing an agent's plan and its code]
-  3. As you can see above the prompts are clearly indicating which agent is used at that moment and what is the clear goal that is not make any changes directly but just planning to do it. The last sentence clearly instructs agents that human in loop in this case my OK or GO is needed for it to execute the plan.
-  4. Note that some information gathering prompts dont need the "Then wait for my OK." if I know it will certainly wont change anything in DB.
+  1. As you can see above the prompts are clearly indicating which agent is used at that moment and what is the clear goal that is not make any changes directly but just planning to do it. The last sentence clearly instructs agents that human in loop in this case my OK or GO is needed for it to execute the plan.
+  2. Note that some information gathering prompts dont need the "Then wait for my OK." if I know it will certainly wont change anything in DB.
 
 - [one thing about money and floating-point numbers]
 -  Float vs cents, in one story. A computer stores decimal numbers on a ruler marked only in halves, quarters, eighths, sixteenths… Some numbers fall exactly on a mark ($3.00, that's why the Espresso test passed). Others, like 4.85, fall between two marks, so the computer stores the nearest mark, a hair below. Add three of those hairs and you get 10.589999999999998. Then int doesn't round: it's a pair of scissors that cuts everything after the decimal point. So the database gets 1058. The receipt formats the same number to two decimals, and formatting rounds: $10.59. The cure: don't measure money with a ruler, count it like coins. Turn the text "4.85" into 485 whole cents once, then only add whole numbers, which are always exact. That's Mei's rule: **money is never a float.**
