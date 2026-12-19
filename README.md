@@ -66,12 +66,12 @@ number of cents, never a float.
 - There are roles and users that work on various aspects of Novapay app development and maintenance, and I play the role of Tech lead who can direct the agents using Claude.
 - As Tech lead I must know when to use which agent like reproducing a bug using qa-engineer or fix a bug and test the API code locally in cloud server.
 - The agents are instructed in various prompt formats like below
-- Use the <role> agent.
-- Goal: <what you want, in one sentence>.
-- Context: <what to read, and where it is>.
-- Limits: <what it must not do>.
-- Done when: <the checks you will make on the result>.
-- Plan first and wait for my OK.
+  - **Use** the <role> **agent**.
+  - **Goal:** <what you want, in one sentence>.
+  - **Context:** <what to read, and where it is>.
+  - **Limits:** <what it must not do>.
+  - **Done when:** <the checks you will make on the result>.
+  - **Plan first and wait for my OK.**
 
 - [one thing about reviewing an agent's plan and its code]
   1. As you can see above the prompts are clearly indicating which agent is used at that moment and what is the clear goal that is not make any changes directly but just planning to do it. The last sentence clearly instructs agents that human in loop in this case my OK or GO is needed for it to execute the plan.
